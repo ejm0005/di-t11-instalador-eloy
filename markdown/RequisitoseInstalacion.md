@@ -1,14 +1,14 @@
 # Requisitos e Instalación
 
-Para ejecutar GymFit 1.0 en tu equipo necesitas contar con un entorno compatible con Java y JavaFX configurado en tu proyecto o distribución:
+Para ejecutar GymFit 1.0 en tu equipo necesitas contar con un entorno compatible con Java y JavaFX:
 
 &nbsp;
 
-1. Instala un JDK compatible con tu proyecto y asegúrate de tener disponibles las librerías de JavaFX (JavaFX 17 o superior).
+1. Instala un JDK compatible con el programa y asegúrate de tener disponibles las librerías de JavaFX (JavaFX 17 o superior).
 
 &nbsp;
 
-2. Accede a GitHub y clona el repositorio de GymFit en tu entorno de desarrollo (IDE).
+2. Accede a GitHub y clona el repositorio de GymFit en tu entorno de desarrollo (IDE), por ejemplo Intellij IDEA.
 
 &nbsp;
 

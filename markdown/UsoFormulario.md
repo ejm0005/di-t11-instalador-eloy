@@ -1,6 +1,6 @@
 # Formulario
 
-# Registrar un nuevo socio
+## Registrar un nuevo socio
 
 1. Pulsa Nuevo socio en la barra de herramientas o usa Ctrl+N.
 
@@ -26,7 +26,7 @@
 
 &nbsp;
 
-# Editar un socio existente
+## Editar un socio existente
 
 1. Haz clic sobre la fila del socio en la tabla Socios registrados para cargar sus datos en el formulario.
 

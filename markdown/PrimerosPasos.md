@@ -20,7 +20,11 @@ Al abrir GymFit, se muestra una ventana principal dividida en tres zonas diferen
 
 &nbsp;
 
-Para empezar a trabajar con la aplicación, consulta Formulario y Tabla de socios.
+![Image](<lib/Interfaz.png>)
+
+&nbsp;
+
+Para empezar a trabajar con la aplicación, consulta [Formulario](<UsoFormulario.md>) y [Tabla de socios](<UsoTabla.md>).
 
 ***
 _Creado con el Personal Edition de HelpNDoc: [Crear fácilmente páginas web de ayuda](<https://www.helpndoc.com/es/descubrir-funciones/>)_

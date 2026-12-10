@@ -18,5 +18,9 @@ La tabla de socios ofrece información clave de cada socio dividida en columnas 
 
 4. **Eliminar ficha:** abre un cuadro de confirmación; si aceptas, elimina el socio de forma permanente (no se puede deshacer) y limpia el formulario (también puedes usar el botón Eliminar ficha o Ctrl+E).
 
+&nbsp;
+
+![Image](<lib/TablaConMenuContextual.png>)
+
 ***
 _Creado con el Personal Edition de HelpNDoc: [Herramienta gratuita de creación de ayuda](<https://www.helpndoc.com/es/herramienta-creacion-documentacion-ayuda/>)_

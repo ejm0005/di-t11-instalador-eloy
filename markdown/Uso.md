@@ -18,7 +18,7 @@ Puedes trabajar tanto con el ratón como mediante los siguientes atajos de tecla
 
 &nbsp;
 
-Para información más detallada, consulta Formulario y Tabla de socios.
+Para información más detallada, consulta [Formulario](<UsoFormulario.md>) y [Tabla de socios](<UsoTabla.md>).
 
 ***
 _Creado con el Personal Edition de HelpNDoc: [Generar EBooks de EPub con facilidad](<https://www.helpndoc.com/es/crear-ebooks-epub/>)_

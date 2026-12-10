@@ -2,7 +2,7 @@
 
 # ¿Por qué me aparece un error de validación al guardar?
 
-Comprueba que has rellenado Nombre, Primer apellido, Fecha de nacimiento e IBAN, y que el IBAN sigue exactamente el formato "ES00 0000 0000 0000 0000 0000". Revisa Formulario para más información.
+Comprueba que has rellenado Nombre, Primer apellido, Fecha de nacimiento e IBAN, y que el IBAN sigue exactamente el formato "ES00 0000 0000 0000 0000 0000". Revisa [Formulario](<UsoFormulario.md>) para más información.
 
 &nbsp;
 
@@ -12,9 +12,15 @@ La aplicación detecta que hay datos introducidos en el formulario y muestra un 
 
 &nbsp;
 
+![Image](<lib/PulsaNuevoConDatos.png>)
+
 # ¿Cómo cambio el estado de un socio a «Inactivo» o «Activo»?
 
-Selecciona al socio en la tabla, haz clic derecho para abrir el menú contextual y pulsa Cambiar estado (Activo / Inactivo). Puedes ver todos los pasos en Tabla de socios.
+Selecciona al socio en la tabla, haz clic derecho para abrir el menú contextual y pulsa Cambiar estado (Activo / Inactivo). Puedes ver todos los pasos en [Tabla de socios](<UsoTabla.md>).
+
+&nbsp;
+
+![Image](<lib/CambiarEstado.png>)
 
 &nbsp;
 

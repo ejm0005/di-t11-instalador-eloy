@@ -20,7 +20,7 @@ Para ejecutar GymFit 1.0 en tu equipo necesitas contar con un entorno compatible
 
 &nbsp;
 
-Una vez instalado el programa, consulte Primeros Pasos para comenzar a familiarizarse con él
+Una vez instalado el programa, consulte [Primeros Pasos](<PrimerosPasos.md>) para comenzar a familiarizarse con él.
 
 ***
 _Creado con el Personal Edition de HelpNDoc: [Guía paso a paso: cómo convertir su documento de Word en un libro electrónico](<https://www.helpndoc.com/es/guias-paso-a-paso/c%C3%B3mo-convertir-un-archivo-docx-de-word-en-un-ebook-epub-o-kindle/>)_
